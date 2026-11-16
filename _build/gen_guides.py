@@ -21,6 +21,7 @@ GUIDES=[
  ('punaises-de-lit-ramonville-saint-agne.html','Punaises de lit à Ramonville-Saint-Agne'),
  ('punaises-de-lit-balma.html','Punaises de lit à Balma'),
  ('punaises-de-lit-colomiers.html','Punaises de lit à Colomiers'),
+ ('punaises-de-lit-cugnaux.html','Punaises de lit à Cugnaux'),
 ]
 MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre']
 def fr_date(d):
@@ -913,5 +914,56 @@ faq=[("Qui contacter à Colomiers en cas de punaises de lit ?","Pour le traiteme
 ("Comment jeter un matelas infesté à Colomiers ?","Emballez-le dans un film plastique fermé et rendez-le inutilisable, puis apportez-le en déchèterie, par exemple à Cornebarrieu ou à Plaisance-du-Touch, avec votre Pass déchèterie gratuit. Vous pouvez aussi prendre rendez-vous pour la collecte des encombrants au 0800 201 440 en précisant qu'il s'agit d'un matelas emballé. Ne le laissez jamais sur le trottoir sans rendez-vous."),
 ("Je suis locataire à Colomiers : qui paie le traitement ?","Le bailleur doit fournir un logement exempt de nuisibles (loi du 6 juillet 1989, article 6). Prévenez-le par écrit dès les premiers signes. La prise en charge dépend ensuite de l'origine de l'infestation et du moment où elle apparaît ; l'ADIL 31 peut vous conseiller gratuitement.")],
 date='2026-11-12')
+
+# 19. CUGNAUX (2026-11-16)
+guide('punaises-de-lit-cugnaux.html',
+"Punaises de lit à Cugnaux (31270) : que faire, qui contacter",
+"Punaises de lit à Cugnaux : premiers gestes en maison ou en appartement, déchèterie de Cugnaux et encombrants de Toulouse Métropole, contacts utiles (mairie, ADIL 31), prix et devis gratuit.",
+"Punaises de lit à Cugnaux : que faire et qui contacter",
+"Cugnaux",
+'''<p class="intro">Cugnaux, commune de Toulouse Métropole au sud-ouest de Toulouse, compte 20 662 habitants selon l'Insee (population municipale en vigueur), un chiffre en hausse d'environ 15 % entre 2017 et 2023. Une commune qui accueille beaucoup de nouveaux habitants voit aussi beaucoup de déménagements et de meubles d'occasion, deux voies classiques d'arrivée des punaises de lit. Voici les bons réflexes et les contacts locaux si vous en trouvez chez vous.</p>
+<h2>Autant de maisons que d'appartements</h2>
+<p>D'après les données Insee 2023, les maisons représentent environ 52,5 % des logements de Cugnaux et les appartements 47,5 %. Environ 51,9 % des résidences principales sont occupées par leur propriétaire et 48,1 % par des locataires. La démarche dépend donc beaucoup de votre situation :</p>
+<ul>
+<li><strong>En maison</strong>, la surface à inspecter est plus grande : chambres, canapé, chambre d'amis peu utilisée. Une inspection pièce par pièce, voire une <a href="/detection-canine-punaises-de-lit-toulouse.html">détection canine</a>, aide à cibler le traitement et à ne pas payer pour des pièces saines.</li>
+<li><strong>En appartement</strong>, les punaises peuvent passer d'un logement à l'autre par les gaines, les plinthes ou les parties communes. Prévenez vos voisins et, en copropriété, le syndic : notre guide sur <a href="/punaises-de-lit-copropriete-syndic.html">le rôle du syndic</a> explique qui fait quoi.</li>
+<li><strong>En location</strong>, le bailleur doit fournir un logement exempt de toute infestation d'espèces nuisibles et parasites (article 6 de la loi du 6 juillet 1989). Prévenez-le par écrit dès les premiers signes, en gardant une copie et des photos. Le détail figure dans notre guide <a href="/punaises-de-lit-locataire-proprietaire.html">locataire ou propriétaire : qui paie ?</a></li>
+<li><strong>Après un emménagement récent</strong>, inspectez les meubles, matelas et cartons dès leur arrivée, surtout s'ils viennent d'occasion ou d'un garde-meubles.</li>
+</ul>
+<h2>Les premiers gestes, dès les premiers signes</h2>
+<ol>
+<li><strong>Confirmez</strong> : cherchez des insectes bruns de la taille d'un pépin de pomme, des petites taches noires sur les coutures du matelas et du sommier, des mues. Notre guide <a href="/reconnaitre-punaises-de-lit.html">reconnaître les punaises de lit</a> vous aide à faire le tri. Des piqûres seules ne suffisent pas à conclure (voir <a href="/piqures-punaises-de-lit.html">piqûres de punaises de lit</a>).</li>
+<li><strong>Ne déplacez rien</strong> d'une pièce à l'autre et n'allez pas dormir ailleurs sans précaution : vous risquez d'étendre l'infestation.</li>
+<li><strong>Lavez le linge à 60 °C</strong> ou passez-le au sèche-linge chaud au moins 30 minutes, puis rangez-le dans des sacs fermés, comme le recommande le site officiel stop-punaises.gouv.fr.</li>
+<li><strong>N'utilisez pas d'insecticide en spray ou en diffuseur</strong> : ils dispersent les punaises sans les éliminer (voir <a href="/terre-de-diatomee-insecticides-remedes-punaises-de-lit.html">ce qui marche et ce qui ne marche pas</a>).</li>
+<li><strong>Faites établir un diagnostic</strong> par une entreprise certifiée, puis comparez les devis. Notre guide <a href="/que-faire-punaises-de-lit.html">que faire en attendant le professionnel</a> détaille la préparation.</li>
+</ol>
+<h2>Se débarrasser d'un matelas ou d'un meuble infesté à Cugnaux</h2>
+<p>Ne déposez jamais un matelas infesté sur le trottoir sans rendez-vous ni près des bacs : il peut être récupéré et contaminer un autre foyer. Emballez-le dans un film plastique fermé et rendez-le inutilisable (voir <a href="/faut-il-jeter-matelas-punaises-de-lit.html">faut-il jeter son matelas ?</a>). À Cugnaux, les déchets relèvent de Toulouse Métropole :</p>
+<ul>
+<li><strong>Déchèterie de Cugnaux</strong> : contrairement à plusieurs communes voisines, Cugnaux a sa propre déchèterie grand public, 1 route de Portet. Elle est réservée aux particuliers et accepte notamment le mobilier et le tout-venant, dans la limite de 3 m³ par jour et par usager. Le Pass déchèterie, gratuit, est obligatoire depuis le 1er mars 2024 (demande sur decoset.fr), et les horaires sont publiés sur le site de Decoset.</li>
+<li><strong>Collecte des encombrants</strong> : uniquement sur rendez-vous, en ligne sur le site de Toulouse Métropole ou au 0800 201 440 (appel gratuit) pour les communes de la métropole hors Toulouse. Les objets sont sortis au plus tôt la veille à 20 h, avec le numéro de demande visible. Le matelas ne figure pas explicitement dans la liste publiée : précisez-le lors de la prise de rendez-vous et signalez qu'il est emballé.</li>
+</ul>
+<h2>Les contacts utiles à Cugnaux et autour</h2>
+<ul>
+<li><strong>Mairie de Cugnaux</strong> : 5 place de l'Église, 31270 Cugnaux, 05 62 20 76 20.</li>
+<li><strong>Toulouse Métropole, déchets</strong> : 0800 201 440 pour les encombrants et les questions de collecte.</li>
+<li><strong>ADIL de la Haute-Garonne</strong> : 4 rue Furgole, 31000 Toulouse, 05 61 22 46 22. Information juridique gratuite pour les locataires et les propriétaires, par exemple en cas de désaccord sur la prise en charge du traitement.</li>
+<li><strong>Information nationale</strong> : 0806 706 806 (prix d'un appel local) et <a href="https://stop-punaises.gouv.fr/" rel="noopener">stop-punaises.gouv.fr</a>.</li>
+<li><strong>Votre médecin ou votre pharmacien</strong> si les piqûres provoquent une forte réaction ou une gêne importante.</li>
+</ul>
+<h2>Combien coûte un traitement à Cugnaux ?</h2>
+<p>Aucune source publique ne donne de tarif propre à Cugnaux : les fourchettes observées pour l'agglomération toulousaine servent de repère, et certaines entreprises ajoutent des frais de déplacement. Le prix dépend surtout de la surface, du nombre de pièces touchées, du degré d'infestation et de la méthode (chaleur, vapeur, cryogénie, produits biocides, souvent combinés). Une maison entière coûte en général bien plus cher qu'une chambre ou un studio. Nos fourchettes de prix, sourcées et mises à jour, sont dans le guide <a href="/prix-traitement-punaises-de-lit-toulouse.html">prix d'un traitement contre les punaises de lit à Toulouse</a>.</p>
+<h2>Bien choisir l'entreprise</h2>
+<ul>
+<li>Exigez le <strong>certificat Certibiocide</strong> si l'entreprise utilise des produits biocides.</li>
+<li>Demandez un <strong>diagnostic avant devis</strong> et un devis écrit détaillé : méthode, nombre de passages, délai entre les passages, garantie éventuelle.</li>
+<li>Méfiez-vous des prix annoncés au téléphone sans visite et des demandes de paiement intégral avant intervention.</li>
+</ul>
+<p class="note">Sources consultées le 16 novembre 2026 : Insee, recensement 2023 (type de logement, statut d'occupation, évolution de la population, données reprises par villesavivre.fr) ; base Banatic du ministère de l'Intérieur (rattachement à Toulouse Métropole, population municipale, coordonnées de la mairie) ; Toulouse Métropole, fiche de la déchèterie de Cugnaux, pages déchèteries et encombrants ; stop-punaises.gouv.fr ; loi n° 89-462 du 6 juillet 1989, article 6. Tada House est un service de mise en relation, sans lien avec la mairie de Cugnaux ni Toulouse Métropole.</p>''',
+faq=[("Qui contacter à Cugnaux en cas de punaises de lit ?","Pour le traitement, une entreprise de désinsectisation certifiée. Pour vos droits de locataire ou de propriétaire, l'ADIL de la Haute-Garonne (05 61 22 46 22) informe gratuitement. La mairie de Cugnaux (05 62 20 76 20) peut vous orienter dans vos démarches."),
+("Comment jeter un matelas infesté à Cugnaux ?","Emballez-le dans un film plastique fermé et rendez-le inutilisable, puis apportez-le à la déchèterie de Cugnaux, 1 route de Portet, avec votre Pass déchèterie gratuit. Vous pouvez aussi prendre rendez-vous pour la collecte des encombrants au 0800 201 440 en précisant qu'il s'agit d'un matelas emballé. Ne le laissez jamais sur le trottoir sans rendez-vous."),
+("Le prix est-il différent à Cugnaux et à Toulouse ?","Aucune source publique ne donne de tarif propre à Cugnaux. Les fourchettes de prix de l'agglomération toulousaine servent de repère ; certaines entreprises facturent en plus un déplacement. Faites préciser ce point sur le devis.")],
+date='2026-11-16')
 
 print('ok')
