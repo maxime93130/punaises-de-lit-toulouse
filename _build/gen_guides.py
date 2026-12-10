@@ -22,6 +22,8 @@ GUIDES=[
  ('punaises-de-lit-balma.html','Punaises de lit à Balma'),
  ('punaises-de-lit-colomiers.html','Punaises de lit à Colomiers'),
  ('punaises-de-lit-cugnaux.html','Punaises de lit à Cugnaux'),
+ ('punaises-de-lit-l-union.html',"Punaises de lit à L'Union"),
+ ('punaises-de-lit-blagnac.html','Punaises de lit à Blagnac'),
 ]
 MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre']
 def fr_date(d):
@@ -965,5 +967,108 @@ faq=[("Qui contacter à Cugnaux en cas de punaises de lit ?","Pour le traitement
 ("Comment jeter un matelas infesté à Cugnaux ?","Emballez-le dans un film plastique fermé et rendez-le inutilisable, puis apportez-le à la déchèterie de Cugnaux, 1 route de Portet, avec votre Pass déchèterie gratuit. Vous pouvez aussi prendre rendez-vous pour la collecte des encombrants au 0800 201 440 en précisant qu'il s'agit d'un matelas emballé. Ne le laissez jamais sur le trottoir sans rendez-vous."),
 ("Le prix est-il différent à Cugnaux et à Toulouse ?","Aucune source publique ne donne de tarif propre à Cugnaux. Les fourchettes de prix de l'agglomération toulousaine servent de repère ; certaines entreprises facturent en plus un déplacement. Faites préciser ce point sur le devis.")],
 date='2026-11-16')
+
+# 20. L'UNION (2026-11-19)
+guide('punaises-de-lit-l-union.html',
+"Punaises de lit à L'Union (31240) : que faire, qui contacter",
+"Punaises de lit à L'Union : premiers gestes dans une maison, aide aux proches âgés, déchèterie de L'Union et encombrants de Toulouse Métropole, contacts utiles (mairie, ADIL 31), prix et devis gratuit.",
+"Punaises de lit à L'Union : que faire et qui contacter",
+"L'Union",
+'''<p class="intro">L'Union, commune de Toulouse Métropole au nord-est de Toulouse, compte 12 638 habitants selon l'Insee (population municipale en vigueur). Les punaises de lit y arrivent comme ailleurs dans l'agglomération : dans les bagages, les meubles et matelas d'occasion, lors d'un déménagement ou au retour d'un séjour. Voici les bons réflexes et les contacts locaux si vous en trouvez chez vous.</p>
+<h2>Une commune de maisons, souvent occupées par leur propriétaire</h2>
+<p>D'après les données Insee 2023, les maisons représentent environ 73,7 % des logements de L'Union et les appartements 26,3 %. Environ 70,8 % des résidences principales sont occupées par leur propriétaire et 29,2 % par des locataires. La population y est assez âgée : l'âge médian est de 51 ans et près de 31 % des habitants ont 65 ans ou plus. Cela change la manière de s'organiser :</p>
+<ul>
+<li><strong>En maison</strong>, la surface à inspecter est plus grande : chambres, canapé, chambre d'amis peu utilisée, pièce où l'on range les affaires des enfants ou petits-enfants de passage. Une inspection pièce par pièce, voire une <a href="/detection-canine-punaises-de-lit-toulouse.html">détection canine</a>, aide à cibler le traitement et à ne pas payer pour des pièces saines.</li>
+<li><strong>Propriétaire occupant</strong>, c'est vous qui choisissez l'entreprise et payez le traitement : prenez le temps de comparer deux ou trois devis après diagnostic, sans céder à l'urgence.</li>
+<li><strong>Pour un proche âgé</strong>, la préparation est souvent le plus difficile : laver tout le linge à 60 °C, vider les placards, déplacer les meubles du bord des murs, refaire un second passage deux à trois semaines plus tard. Prévoyez de l'aide de la famille ou des voisins et demandez à l'entreprise ce qu'elle prend en charge elle-même.</li>
+<li><strong>En location</strong>, le bailleur doit fournir un logement exempt de toute infestation d'espèces nuisibles et parasites (article 6 de la loi du 6 juillet 1989). Prévenez-le par écrit dès les premiers signes. Le détail figure dans notre guide <a href="/punaises-de-lit-locataire-proprietaire.html">locataire ou propriétaire : qui paie ?</a></li>
+</ul>
+<h2>Les premiers gestes, dès les premiers signes</h2>
+<ol>
+<li><strong>Confirmez</strong> : cherchez des insectes bruns de la taille d'un pépin de pomme, des petites taches noires sur les coutures du matelas et du sommier, des mues. Notre guide <a href="/reconnaitre-punaises-de-lit.html">reconnaître les punaises de lit</a> vous aide à faire le tri. Des piqûres seules ne suffisent pas à conclure (voir <a href="/piqures-punaises-de-lit.html">piqûres de punaises de lit</a>).</li>
+<li><strong>Ne déplacez rien</strong> d'une pièce à l'autre et n'allez pas dormir ailleurs sans précaution : vous risquez d'étendre l'infestation, y compris chez les proches qui vous hébergent.</li>
+<li><strong>Lavez le linge à 60 °C</strong> ou passez-le au sèche-linge chaud au moins 30 minutes, puis rangez-le dans des sacs fermés, comme le recommande le site officiel stop-punaises.gouv.fr.</li>
+<li><strong>N'utilisez pas d'insecticide en spray ou en diffuseur</strong> : ils dispersent les punaises sans les éliminer et peuvent être dangereux pour la santé (voir <a href="/terre-de-diatomee-insecticides-remedes-punaises-de-lit.html">ce qui marche et ce qui ne marche pas</a>).</li>
+<li><strong>Faites établir un diagnostic</strong> par une entreprise certifiée, puis comparez les devis. Notre guide <a href="/que-faire-punaises-de-lit.html">que faire en attendant le professionnel</a> détaille la préparation.</li>
+</ol>
+<h2>Se débarrasser d'un matelas ou d'un meuble infesté à L'Union</h2>
+<p>Ne déposez jamais un matelas infesté sur le trottoir sans rendez-vous ni près des bacs : il peut être récupéré et contaminer un autre foyer. Emballez-le dans un film plastique fermé et rendez-le inutilisable (voir <a href="/faut-il-jeter-matelas-punaises-de-lit.html">faut-il jeter son matelas ?</a>). À L'Union, les déchets relèvent de Toulouse Métropole :</p>
+<ul>
+<li><strong>Déchèterie de L'Union</strong> : la commune a sa propre déchèterie, rue d'Ariane (quartier de Montredon), gérée par Decoset. Le Pass déchèterie, gratuit, est obligatoire depuis le 1er mars 2024 (demande sur decoset.fr). Vérifiez les horaires à jour sur le site de Decoset avant de vous déplacer.</li>
+<li><strong>Collecte des encombrants</strong> : uniquement sur rendez-vous, en ligne sur le site de Toulouse Métropole ou au 0800 201 440 (appel gratuit) pour les communes de la métropole hors Toulouse. Les objets sont sortis au plus tôt la veille à 20 h, avec le numéro de demande visible, et seuls les objets déclarés sont enlevés. Le matelas ne figure pas explicitement dans la liste publiée : précisez-le lors de la prise de rendez-vous et signalez qu'il est emballé. C'est une solution utile si vous ne pouvez pas transporter un matelas vous-même.</li>
+</ul>
+<h2>Les contacts utiles à L'Union et autour</h2>
+<ul>
+<li><strong>Mairie de L'Union</strong> : 6 bis avenue des Pyrénées, 31240 L'Union, 05 62 89 22 89.</li>
+<li><strong>Toulouse Métropole, déchets</strong> : 0800 201 440 pour les encombrants et les questions de collecte.</li>
+<li><strong>ADIL de la Haute-Garonne</strong> : 4 rue Furgole, 31000 Toulouse, 05 61 22 46 22. Information juridique gratuite pour les locataires et les propriétaires, par exemple en cas de désaccord sur la prise en charge du traitement.</li>
+<li><strong>Information nationale</strong> : 0806 706 806 (prix d'un appel local) et <a href="https://stop-punaises.gouv.fr/" rel="noopener">stop-punaises.gouv.fr</a>.</li>
+<li><strong>Votre médecin ou votre pharmacien</strong> si les piqûres provoquent une forte réaction ou une gêne importante.</li>
+</ul>
+<h2>Combien coûte un traitement à L'Union ?</h2>
+<p>Aucune source publique ne donne de tarif propre à L'Union : les fourchettes observées pour l'agglomération toulousaine servent de repère, et certaines entreprises ajoutent des frais de déplacement. Le prix dépend surtout de la surface, du nombre de pièces touchées, du degré d'infestation et de la méthode (chaleur, vapeur, cryogénie, produits biocides, souvent combinés). Une maison entière coûte en général bien plus cher qu'une chambre : d'où l'intérêt d'un diagnostic qui localise les foyers. Nos fourchettes de prix, sourcées et mises à jour, sont dans le guide <a href="/prix-traitement-punaises-de-lit-toulouse.html">prix d'un traitement contre les punaises de lit à Toulouse</a>.</p>
+<h2>Bien choisir l'entreprise</h2>
+<ul>
+<li>Exigez le <strong>certificat Certibiocide</strong> si l'entreprise utilise des produits biocides.</li>
+<li>Demandez un <strong>diagnostic avant devis</strong> et un devis écrit détaillé : méthode, nombre de passages, délai entre les passages, garantie éventuelle.</li>
+<li>Méfiez-vous des démarchages à domicile ou par téléphone, des prix annoncés sans visite et des demandes de paiement intégral avant intervention. Si un proche âgé a signé un devis sous la pression, l'ADIL ou une association de consommateurs peut vous orienter.</li>
+</ul>
+<p class="note">Sources consultées le 19 novembre 2026 : Insee, recensement 2023 (type de logement, statut d'occupation, structure par âge, données reprises par villesavivre.fr) ; base Banatic du ministère de l'Intérieur (rattachement à Toulouse Métropole, population municipale, coordonnées de la mairie) ; Decoset, jeu de données « géolocalisation des équipements » (Haute-Garonne Open Data : déchèterie de L'Union, rue d'Ariane) ; Toulouse Métropole, pages déchèteries et encombrants ; stop-punaises.gouv.fr ; loi n° 89-462 du 6 juillet 1989, article 6. Tada House est un service de mise en relation, sans lien avec la mairie de L'Union ni Toulouse Métropole.</p>''',
+faq=[("Qui contacter à L'Union en cas de punaises de lit ?","Pour le traitement, une entreprise de désinsectisation certifiée. Pour vos droits de locataire ou de propriétaire, l'ADIL de la Haute-Garonne (05 61 22 46 22) informe gratuitement. La mairie de L'Union (05 62 89 22 89) peut vous orienter dans vos démarches."),
+("Comment jeter un matelas infesté à L'Union ?","Emballez-le dans un film plastique fermé et rendez-le inutilisable, puis apportez-le à la déchèterie de L'Union, rue d'Ariane, avec votre Pass déchèterie gratuit. Si vous ne pouvez pas le transporter, prenez rendez-vous pour la collecte des encombrants au 0800 201 440 en précisant qu'il s'agit d'un matelas emballé. Ne le laissez jamais sur le trottoir sans rendez-vous."),
+("Mon parent âgé a des punaises de lit : comment l'aider ?","Aidez-le à confirmer l'infestation, à obtenir un diagnostic et à comparer les devis. Organisez la préparation (lavage du linge à 60 °C, sacs fermés, meubles écartés des murs) et le second passage. Évitez qu'il dorme ailleurs sans précaution, pour ne pas déplacer les punaises.")],
+date='2026-11-19')
+
+# 21. BLAGNAC (2026-11-26)
+guide('punaises-de-lit-blagnac.html',
+"Punaises de lit à Blagnac (31700) : que faire, qui contacter",
+"Punaises de lit à Blagnac : premiers gestes en appartement, retour de voyage, droits des locataires, déchèterie de Blagnac et encombrants de Toulouse Métropole, contacts utiles, prix et devis gratuit.",
+"Punaises de lit à Blagnac : que faire et qui contacter",
+"Blagnac",
+'''<p class="intro">Blagnac, commune de Toulouse Métropole à l'ouest de Toulouse, compte 27 604 habitants selon l'Insee (population municipale en vigueur) et a gagné environ 12,6 % d'habitants entre 2017 et 2023. Les punaises de lit y arrivent comme ailleurs : dans les bagages, les meubles et matelas d'occasion, lors d'un déménagement. Voici les bons réflexes et les contacts locaux si vous en trouvez chez vous.</p>
+<h2>Une commune d'appartements et de locataires</h2>
+<p>D'après les données Insee 2023, les appartements représentent environ 69,7 % des logements de Blagnac et les maisons 30,3 %. Environ 55,3 % des habitants sont locataires de leur logement. La population est plutôt jeune : l'âge médian est de 37 ans et les 15-24 ans représentent 13,2 % des habitants. Cela compte pour s'organiser :</p>
+<ul>
+<li><strong>En immeuble</strong>, les punaises peuvent passer d'un logement à l'autre par les gaines, les plinthes et les parties communes. Prévenez votre bailleur ou votre syndic sans attendre : un traitement isolé dans un seul appartement échoue souvent si les voisins sont touchés. Notre guide <a href="/punaises-de-lit-copropriete-syndic.html">copropriété : le rôle du syndic</a> détaille qui fait quoi.</li>
+<li><strong>En location</strong>, le bailleur doit fournir un logement exempt de toute infestation d'espèces nuisibles et parasites (article 6 de la loi du 6 juillet 1989). Prévenez-le par écrit dès les premiers signes. Le détail figure dans notre guide <a href="/punaises-de-lit-locataire-proprietaire.html">locataire ou propriétaire : qui paie ?</a></li>
+<li><strong>Après un déménagement</strong>, fréquent dans une commune en croissance, inspectez les cartons, les meubles et la literie avant de les installer, surtout s'ils sont d'occasion.</li>
+</ul>
+<h2>Au retour d'un voyage</h2>
+<p>Blagnac accueille l'aéroport Toulouse-Blagnac, et beaucoup d'habitants voyagent pour leurs loisirs ou leur travail. Les punaises de lit se transportent surtout dans les valises : au retour d'un hôtel ou d'une location, défaites la valise hors de la chambre, lavez les vêtements à 60 °C ou passez-les au sèche-linge chaud au moins 30 minutes, et aspirez la valise. Tous les conseils sont dans notre guide <a href="/punaises-de-lit-voyage-hotel.html">voyage et hôtel : ne pas les ramener</a>.</p>
+<h2>Les premiers gestes, dès les premiers signes</h2>
+<ol>
+<li><strong>Confirmez</strong> : cherchez des insectes bruns de la taille d'un pépin de pomme, des petites taches noires sur les coutures du matelas et du sommier, des mues. Notre guide <a href="/reconnaitre-punaises-de-lit.html">reconnaître les punaises de lit</a> vous aide à faire le tri. Des piqûres seules ne suffisent pas à conclure (voir <a href="/piqures-punaises-de-lit.html">piqûres de punaises de lit</a>).</li>
+<li><strong>Ne déplacez rien</strong> d'une pièce à l'autre et n'allez pas dormir ailleurs sans précaution : vous risquez d'étendre l'infestation.</li>
+<li><strong>Lavez le linge à 60 °C</strong> ou passez-le au sèche-linge chaud au moins 30 minutes, puis rangez-le dans des sacs fermés, comme le recommande le site officiel stop-punaises.gouv.fr.</li>
+<li><strong>N'utilisez pas d'insecticide en spray ou en diffuseur</strong> : ils dispersent les punaises sans les éliminer et peuvent être dangereux pour la santé (voir <a href="/terre-de-diatomee-insecticides-remedes-punaises-de-lit.html">ce qui marche et ce qui ne marche pas</a>).</li>
+<li><strong>Faites établir un diagnostic</strong> par une entreprise certifiée, puis comparez les devis. Notre guide <a href="/que-faire-punaises-de-lit.html">que faire en attendant le professionnel</a> détaille la préparation.</li>
+</ol>
+<h2>Se débarrasser d'un matelas ou d'un meuble infesté à Blagnac</h2>
+<p>Ne déposez jamais un matelas infesté sur le trottoir sans rendez-vous ni dans le local poubelles de l'immeuble : il peut être récupéré et contaminer un autre foyer. Emballez-le dans un film plastique fermé et rendez-le inutilisable (voir <a href="/faut-il-jeter-matelas-punaises-de-lit.html">faut-il jeter son matelas ?</a>). À Blagnac, les déchets relèvent de Toulouse Métropole :</p>
+<ul>
+<li><strong>Déchèterie de Blagnac</strong> : déchèterie grand public, 20 rue des Orfèvres, réservée aux particuliers. Le Pass déchèterie, gratuit, est obligatoire depuis le 1er mars 2024 (demande sur decoset.fr) et les dépôts sont limités à 3 m³ par jour et par usager. Les horaires sont publiés sur le site de Decoset, qui gère les déchèteries grand public de la métropole : vérifiez-les avant de vous déplacer.</li>
+<li><strong>Collecte des encombrants</strong> : uniquement sur rendez-vous, en ligne sur le site de Toulouse Métropole ou au 0800 201 440 (appel gratuit) pour les communes de la métropole hors Toulouse. Les objets sont sortis au plus tôt la veille à 20 h, avec le numéro de demande visible, et seuls les objets déclarés sont enlevés. Précisez lors de la prise de rendez-vous qu'il s'agit d'un matelas emballé. C'est une solution utile si vous n'avez pas de véhicule.</li>
+</ul>
+<h2>Les contacts utiles à Blagnac et autour</h2>
+<ul>
+<li><strong>Mairie de Blagnac</strong> : 05 61 71 72 00, site mairie-blagnac.fr.</li>
+<li><strong>Toulouse Métropole, déchets</strong> : 0800 201 440 pour les encombrants et les questions de collecte.</li>
+<li><strong>ADIL de la Haute-Garonne</strong> : 4 rue Furgole, 31000 Toulouse, 05 61 22 46 22. Information juridique gratuite pour les locataires et les propriétaires, par exemple en cas de désaccord sur la prise en charge du traitement.</li>
+<li><strong>Information nationale</strong> : 0806 706 806 (prix d'un appel local) et <a href="https://stop-punaises.gouv.fr/" rel="noopener">stop-punaises.gouv.fr</a>.</li>
+<li><strong>Votre médecin ou votre pharmacien</strong> si les piqûres provoquent une forte réaction ou une gêne importante.</li>
+</ul>
+<h2>Combien coûte un traitement à Blagnac ?</h2>
+<p>Aucune source publique ne donne de tarif propre à Blagnac : les fourchettes observées pour l'agglomération toulousaine servent de repère, et certaines entreprises ajoutent des frais de déplacement. Le prix dépend surtout de la surface, du nombre de pièces touchées, du degré d'infestation et de la méthode (chaleur, vapeur, cryogénie, produits biocides, souvent combinés). Nos fourchettes de prix, sourcées et mises à jour, sont dans le guide <a href="/prix-traitement-punaises-de-lit-toulouse.html">prix d'un traitement contre les punaises de lit à Toulouse</a>.</p>
+<h2>Bien choisir l'entreprise</h2>
+<ul>
+<li>Exigez le <strong>certificat Certibiocide</strong> si l'entreprise utilise des produits biocides.</li>
+<li>Demandez un <strong>diagnostic avant devis</strong> et un devis écrit détaillé : méthode, nombre de passages, délai entre les passages, garantie éventuelle.</li>
+<li>Méfiez-vous des démarchages à domicile ou par téléphone, des prix annoncés sans visite et des demandes de paiement intégral avant intervention.</li>
+</ul>
+<p class="note">Sources consultées le 26 novembre 2026 : Insee, recensement 2023 (type de logement, statut d'occupation, structure par âge, évolution de la population, données reprises par villesavivre.fr) ; base Banatic du ministère de l'Intérieur (rattachement à Toulouse Métropole, population municipale, téléphone de la mairie) ; Toulouse Métropole, fiche de la déchèterie de Blagnac et pages déchèteries et encombrants ; stop-punaises.gouv.fr ; loi n° 89-462 du 6 juillet 1989, article 6. Tada House est un service de mise en relation, sans lien avec la mairie de Blagnac ni Toulouse Métropole.</p>''',
+faq=[("Qui contacter à Blagnac en cas de punaises de lit ?","Pour le traitement, une entreprise de désinsectisation certifiée. Si vous êtes locataire, prévenez votre bailleur par écrit ; en immeuble, prévenez aussi le syndic. Pour vos droits, l'ADIL de la Haute-Garonne (05 61 22 46 22) informe gratuitement."),
+("Comment jeter un matelas infesté à Blagnac ?","Emballez-le dans un film plastique fermé et rendez-le inutilisable, puis apportez-le à la déchèterie de Blagnac, 20 rue des Orfèvres, avec votre Pass déchèterie gratuit. Sans véhicule, prenez rendez-vous pour la collecte des encombrants au 0800 201 440 en précisant qu'il s'agit d'un matelas emballé. Ne le laissez jamais sur le trottoir sans rendez-vous."),
+("Comment éviter de ramener des punaises de lit de voyage ?","Posez la valise sur un porte-bagages inspecté pendant le séjour, puis défaites-la hors de la chambre au retour. Lavez les vêtements à 60 °C ou passez-les au sèche-linge chaud au moins 30 minutes et aspirez la valise.")],
+date='2026-11-26')
 
 print('ok')
