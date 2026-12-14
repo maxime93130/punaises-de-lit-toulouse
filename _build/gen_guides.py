@@ -24,6 +24,7 @@ GUIDES=[
  ('punaises-de-lit-cugnaux.html','Punaises de lit à Cugnaux'),
  ('punaises-de-lit-l-union.html',"Punaises de lit à L'Union"),
  ('punaises-de-lit-blagnac.html','Punaises de lit à Blagnac'),
+ ('punaises-de-lit-muret.html','Punaises de lit à Muret'),
 ]
 MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre']
 def fr_date(d):
@@ -1070,5 +1071,56 @@ faq=[("Qui contacter à Blagnac en cas de punaises de lit ?","Pour le traitement
 ("Comment jeter un matelas infesté à Blagnac ?","Emballez-le dans un film plastique fermé et rendez-le inutilisable, puis apportez-le à la déchèterie de Blagnac, 20 rue des Orfèvres, avec votre Pass déchèterie gratuit. Sans véhicule, prenez rendez-vous pour la collecte des encombrants au 0800 201 440 en précisant qu'il s'agit d'un matelas emballé. Ne le laissez jamais sur le trottoir sans rendez-vous."),
 ("Comment éviter de ramener des punaises de lit de voyage ?","Posez la valise sur un porte-bagages inspecté pendant le séjour, puis défaites-la hors de la chambre au retour. Lavez les vêtements à 60 °C ou passez-les au sèche-linge chaud au moins 30 minutes et aspirez la valise.")],
 date='2026-11-26')
+
+# 22. MURET (2026-12-14)
+guide('punaises-de-lit-muret.html',
+"Punaises de lit à Muret (31600) : que faire, qui contacter",
+"Punaises de lit à Muret : premiers gestes en maison ou en appartement, droits des locataires, déchèterie du Muretain Agglo à Joffrery, encombrants, contacts utiles, prix et devis gratuit.",
+"Punaises de lit à Muret : que faire et qui contacter",
+"Muret",
+'''<p class="intro">Muret, sous-préfecture de la Haute-Garonne au sud-ouest de Toulouse, compte 26 079 habitants selon l'Insee et a gagné environ 4,6 % d'habitants entre 2017 et 2023. Contrairement aux communes de Toulouse Métropole, elle fait partie du Muretain Agglo : les règles pour les déchèteries et les encombrants n'y sont pas les mêmes qu'à Toulouse. Voici les bons réflexes et les contacts locaux si vous trouvez des punaises de lit chez vous.</p>
+<h2>Une commune partagée entre maisons et appartements</h2>
+<p>D'après les données Insee 2023, les maisons représentent environ 53,1 % des logements de Muret et les appartements 46,9 %. Les habitants se répartissent presque à parts égales entre propriétaires (51,5 %) et locataires (48,5 %), et l'âge médian est de 43 ans. Un peu plus d'un logement sur cinq est un logement social (21 % des résidences principales au recensement de 2018, selon la fiche Insee de l'Observatoire national de la politique de la ville). Selon votre situation :</p>
+<ul>
+<li><strong>En maison</strong>, vous organisez vous-même le traitement. Vérifiez toutes les chambres, le canapé et les pièces où dorment les invités, et traitez la maison en une seule fois pour éviter que les punaises changent de pièce.</li>
+<li><strong>En appartement</strong>, les punaises peuvent passer d'un logement à l'autre par les gaines, les plinthes et les parties communes. Prévenez votre bailleur ou votre syndic sans attendre (voir <a href="/punaises-de-lit-copropriete-syndic.html">copropriété : le rôle du syndic</a>).</li>
+<li><strong>En location, y compris en logement social</strong>, le bailleur doit fournir un logement exempt de toute infestation d'espèces nuisibles et parasites (article 6 de la loi du 6 juillet 1989). Prévenez-le par écrit dès les premiers signes. Le détail figure dans notre guide <a href="/punaises-de-lit-locataire-proprietaire.html">locataire ou propriétaire : qui paie ?</a></li>
+</ul>
+<h2>Les premiers gestes, dès les premiers signes</h2>
+<ol>
+<li><strong>Confirmez</strong> : cherchez des insectes bruns de la taille d'un pépin de pomme, des petites taches noires sur les coutures du matelas et du sommier, des mues. Notre guide <a href="/reconnaitre-punaises-de-lit.html">reconnaître les punaises de lit</a> vous aide à faire le tri. Des piqûres seules ne suffisent pas à conclure (voir <a href="/piqures-punaises-de-lit.html">piqûres de punaises de lit</a>).</li>
+<li><strong>Ne déplacez rien</strong> d'une pièce à l'autre et n'allez pas dormir ailleurs sans précaution : vous risquez d'étendre l'infestation.</li>
+<li><strong>Lavez le linge à 60 °C</strong> ou passez-le au sèche-linge chaud au moins 30 minutes, puis rangez-le dans des sacs fermés, comme le recommande le site officiel stop-punaises.gouv.fr.</li>
+<li><strong>N'utilisez pas d'insecticide en spray ou en diffuseur</strong> : ils dispersent les punaises sans les éliminer et peuvent être dangereux pour la santé (voir <a href="/terre-de-diatomee-insecticides-remedes-punaises-de-lit.html">ce qui marche et ce qui ne marche pas</a>).</li>
+<li><strong>Faites établir un diagnostic</strong> par une entreprise certifiée, puis comparez les devis. Notre guide <a href="/que-faire-punaises-de-lit.html">que faire en attendant le professionnel</a> détaille la préparation.</li>
+</ol>
+<h2>Se débarrasser d'un matelas ou d'un meuble infesté à Muret</h2>
+<p>Ne déposez jamais un matelas infesté sur le trottoir en dehors d'une collecte prévue, ni dans un local poubelles : il peut être récupéré et contaminer un autre foyer. Emballez-le dans un film plastique fermé et rendez-le inutilisable (voir <a href="/faut-il-jeter-matelas-punaises-de-lit.html">faut-il jeter son matelas ?</a>). À Muret, les déchets relèvent du Muretain Agglo, pas de Toulouse Métropole : le Pass déchèterie de Decoset et le numéro 0800 201 440 ne s'appliquent pas ici.</p>
+<ul>
+<li><strong>Déchèterie de Muret</strong> : rue Jean-François Romieu, zone industrielle de Joffrery. L'accès est gratuit et réservé aux particuliers des communes du Muretain Agglo, après enregistrement de la plaque d'immatriculation de votre véhicule (formulaire sur le site de l'agglo). Horaires d'hiver, du 1er octobre au 31 mars : du lundi au vendredi de 9 h à 12 h et de 13 h 30 à 18 h, le samedi de 9 h à 18 h ; fermée le dimanche et les jours fériés. Les encombrants y sont acceptés.</li>
+<li><strong>Collecte des encombrants</strong> : à Muret, elle est assurée par la commune et non par l'agglo. Renseignez-vous auprès de la mairie sur les dates et les modalités, et précisez qu'il s'agit d'un matelas emballé. C'est une solution utile si vous n'avez pas de véhicule.</li>
+<li><strong>Service environnement du Muretain Agglo</strong> : 05 34 46 30 50 pour toute question sur les déchèteries et les collectes.</li>
+</ul>
+<h2>Les contacts utiles à Muret et autour</h2>
+<ul>
+<li><strong>Mairie de Muret</strong> : 27 rue Castelvielh, 05 61 51 95 95, site mairie-muret.fr.</li>
+<li><strong>Le Muretain Agglo</strong> : 8 bis avenue Vincent Auriol, 05 34 46 30 30 (standard).</li>
+<li><strong>ADIL de la Haute-Garonne</strong> : 4 rue Furgole, 31000 Toulouse, 05 61 22 46 22. Information juridique gratuite pour les locataires et les propriétaires, par exemple en cas de désaccord sur la prise en charge du traitement.</li>
+<li><strong>Information nationale</strong> : 0806 706 806 (prix d'un appel local) et <a href="https://stop-punaises.gouv.fr/" rel="noopener">stop-punaises.gouv.fr</a>.</li>
+<li><strong>Votre médecin ou votre pharmacien</strong> si les piqûres provoquent une forte réaction ou une gêne importante.</li>
+</ul>
+<h2>Combien coûte un traitement à Muret ?</h2>
+<p>Aucune source publique ne donne de tarif propre à Muret : les fourchettes observées pour l'agglomération toulousaine servent de repère, et certaines entreprises basées à Toulouse ajoutent des frais de déplacement pour le Muretain. Le prix dépend surtout de la surface, du nombre de pièces touchées, du degré d'infestation et de la méthode (chaleur, vapeur, cryogénie, produits biocides, souvent combinés). Une maison avec plusieurs chambres coûte en général plus cher qu'un appartement. Nos fourchettes de prix, sourcées et mises à jour, sont dans le guide <a href="/prix-traitement-punaises-de-lit-toulouse.html">prix d'un traitement contre les punaises de lit à Toulouse</a>.</p>
+<h2>Bien choisir l'entreprise</h2>
+<ul>
+<li>Exigez le <strong>certificat Certibiocide</strong> si l'entreprise utilise des produits biocides.</li>
+<li>Demandez un <strong>diagnostic avant devis</strong> et un devis écrit détaillé : méthode, nombre de passages, délai entre les passages, frais de déplacement, garantie éventuelle.</li>
+<li>Méfiez-vous des démarchages à domicile ou par téléphone, des prix annoncés sans visite et des demandes de paiement intégral avant intervention.</li>
+</ul>
+<p class="note">Sources consultées le 14 décembre 2026 : Insee, recensement 2023 (population, évolution 2017-2023, type de logement, statut d'occupation, âge médian, données reprises par villesavivre.fr) ; Insee, recensement 2018, fiche « logement » de l'Observatoire national de la politique de la ville (part des logements sociaux de la commune) ; base Banatic du ministère de l'Intérieur (statut de chef-lieu d'arrondissement, coordonnées de la mairie) ; Le Muretain Agglo, pages « Accéder en déchèterie », « Collecte des encombrants » et « Ma déchèterie » ; stop-punaises.gouv.fr ; loi n° 89-462 du 6 juillet 1989, article 6. Tada House est un service de mise en relation, sans lien avec la mairie de Muret ni le Muretain Agglo.</p>''',
+faq=[("Qui contacter à Muret en cas de punaises de lit ?","Pour le traitement, une entreprise de désinsectisation certifiée. Si vous êtes locataire, prévenez votre bailleur par écrit ; en immeuble, prévenez aussi le syndic. Pour vos droits, l'ADIL de la Haute-Garonne (05 61 22 46 22) informe gratuitement. La mairie de Muret (05 61 51 95 95) peut vous orienter."),
+("Comment jeter un matelas infesté à Muret ?","Emballez-le dans un film plastique fermé et rendez-le inutilisable, puis apportez-le à la déchèterie de Muret, rue Jean-François Romieu (zone de Joffrery), après avoir enregistré votre plaque d'immatriculation auprès du Muretain Agglo. Sans véhicule, renseignez-vous auprès de la mairie, qui assure la collecte des encombrants à Muret. Ne le laissez jamais sur le trottoir en dehors d'une collecte prévue."),
+("Le Pass déchèterie de Toulouse Métropole fonctionne-t-il à Muret ?","Non. Muret fait partie du Muretain Agglo, qui gère ses propres déchèteries. L'accès à la déchèterie de Muret se fait après enregistrement de la plaque d'immatriculation de votre véhicule, gratuitement pour les particuliers des communes de l'agglo.")],
+date='2026-12-14')
 
 print('ok')
