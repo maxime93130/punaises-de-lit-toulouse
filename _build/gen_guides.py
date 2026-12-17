@@ -25,6 +25,7 @@ GUIDES=[
  ('punaises-de-lit-l-union.html',"Punaises de lit à L'Union"),
  ('punaises-de-lit-blagnac.html','Punaises de lit à Blagnac'),
  ('punaises-de-lit-muret.html','Punaises de lit à Muret'),
+ ('punaises-de-lit-saint-orens-de-gameville.html','Punaises de lit à Saint-Orens-de-Gameville'),
 ]
 MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre']
 def fr_date(d):
@@ -1122,5 +1123,58 @@ faq=[("Qui contacter à Muret en cas de punaises de lit ?","Pour le traitement, 
 ("Comment jeter un matelas infesté à Muret ?","Emballez-le dans un film plastique fermé et rendez-le inutilisable, puis apportez-le à la déchèterie de Muret, rue Jean-François Romieu (zone de Joffrery), après avoir enregistré votre plaque d'immatriculation auprès du Muretain Agglo. Sans véhicule, renseignez-vous auprès de la mairie, qui assure la collecte des encombrants à Muret. Ne le laissez jamais sur le trottoir en dehors d'une collecte prévue."),
 ("Le Pass déchèterie de Toulouse Métropole fonctionne-t-il à Muret ?","Non. Muret fait partie du Muretain Agglo, qui gère ses propres déchèteries. L'accès à la déchèterie de Muret se fait après enregistrement de la plaque d'immatriculation de votre véhicule, gratuitement pour les particuliers des communes de l'agglo.")],
 date='2026-12-14')
+
+# 23. SAINT-ORENS-DE-GAMEVILLE (2026-12-17)
+guide('punaises-de-lit-saint-orens-de-gameville.html',
+"Punaises de lit à Saint-Orens-de-Gameville (31650) : que faire",
+"Punaises de lit à Saint-Orens-de-Gameville : premiers gestes en maison ou en appartement, emménagement dans un logement neuf, droits des locataires, déchèteries et encombrants de Toulouse Métropole, contacts utiles, prix et devis gratuit.",
+"Punaises de lit à Saint-Orens-de-Gameville : que faire et qui contacter",
+"Saint-Orens-de-Gameville",
+'''<p class="intro">Saint-Orens-de-Gameville, commune de Toulouse Métropole au sud-est de Toulouse, compte 14 646 habitants selon l'Insee (population municipale 2023). Sa population a fortement augmenté ces dernières années : environ 23,8 % d'habitants en plus entre 2017 et 2023. Les punaises de lit y arrivent comme ailleurs : dans les bagages, les meubles et matelas d'occasion, lors d'un déménagement. Voici les bons réflexes et les contacts locaux si vous en trouvez chez vous.</p>
+<h2>Une commune de maisons qui accueille beaucoup de nouveaux habitants</h2>
+<p>D'après les données Insee 2023, les maisons représentent environ 59,7 % des logements de Saint-Orens et les appartements 40,3 %. Environ 59,5 % des habitants sont propriétaires de leur logement et 40,5 % locataires. L'âge médian est de 43 ans, et près d'un habitant sur quatre a 65 ans ou plus (16,8 % de 65 à 79 ans et 7,3 % de 80 ans et plus). Selon votre situation :</p>
+<ul>
+<li><strong>En maison</strong>, vous organisez vous-même le traitement. Vérifiez toutes les chambres, le canapé et les pièces où dorment les invités, et faites traiter la maison en une seule fois pour éviter que les punaises changent de pièce.</li>
+<li><strong>En appartement</strong>, y compris dans une résidence récente, les punaises peuvent passer d'un logement à l'autre par les gaines, les plinthes et les parties communes. Prévenez votre bailleur ou votre syndic sans attendre (voir <a href="/punaises-de-lit-copropriete-syndic.html">copropriété : le rôle du syndic</a>).</li>
+<li><strong>En location</strong>, le bailleur doit fournir un logement exempt de toute infestation d'espèces nuisibles et parasites (article 6 de la loi du 6 juillet 1989). Prévenez-le par écrit dès les premiers signes. Le détail figure dans notre guide <a href="/punaises-de-lit-locataire-proprietaire.html">locataire ou propriétaire : qui paie ?</a></li>
+<li><strong>Pour un parent âgé</strong> qui vit seul, aidez-le à vérifier la literie, à laver le linge à 60 °C et à préparer le logement avant le passage du professionnel : ces gestes demandent du temps et de la force.</li>
+</ul>
+<h2>Emménager sans emporter de punaises de lit</h2>
+<p>Un logement neuf n'est pas une protection : les punaises de lit ne viennent pas du bâtiment mais de ce que l'on y apporte. Dans une commune où beaucoup de foyers viennent d'emménager, le déménagement est un moment à risque. Inspectez les coutures du matelas, du sommier et du canapé avant de les charger, méfiez-vous des meubles et de la literie d'occasion, et défaites les cartons pièce par pièce en regardant les recoins. Si vous aviez des punaises dans votre ancien logement, faites-le traiter avant de partir et lavez tout le linge à 60 °C avant l'emménagement.</p>
+<h2>Les premiers gestes, dès les premiers signes</h2>
+<ol>
+<li><strong>Confirmez</strong> : cherchez des insectes bruns de la taille d'un pépin de pomme, des petites taches noires sur les coutures du matelas et du sommier, des mues. Notre guide <a href="/reconnaitre-punaises-de-lit.html">reconnaître les punaises de lit</a> vous aide à faire le tri. Des piqûres seules ne suffisent pas à conclure (voir <a href="/piqures-punaises-de-lit.html">piqûres de punaises de lit</a>).</li>
+<li><strong>Ne déplacez rien</strong> d'une pièce à l'autre et n'allez pas dormir ailleurs sans précaution : vous risquez d'étendre l'infestation.</li>
+<li><strong>Lavez le linge à 60 °C</strong> ou passez-le au sèche-linge chaud au moins 30 minutes, puis rangez-le dans des sacs fermés, comme le recommande le site officiel stop-punaises.gouv.fr.</li>
+<li><strong>N'utilisez pas d'insecticide en spray ou en diffuseur</strong> : ils dispersent les punaises sans les éliminer et peuvent être dangereux pour la santé (voir <a href="/terre-de-diatomee-insecticides-remedes-punaises-de-lit.html">ce qui marche et ce qui ne marche pas</a>).</li>
+<li><strong>Faites établir un diagnostic</strong> par une entreprise certifiée, puis comparez les devis. Notre guide <a href="/que-faire-punaises-de-lit.html">que faire en attendant le professionnel</a> détaille la préparation.</li>
+</ol>
+<h2>Se débarrasser d'un matelas ou d'un meuble infesté à Saint-Orens</h2>
+<p>Ne déposez jamais un matelas infesté sur le trottoir sans rendez-vous ni dans un local poubelles : il peut être récupéré et contaminer un autre foyer. Emballez-le dans un film plastique fermé et rendez-le inutilisable (voir <a href="/faut-il-jeter-matelas-punaises-de-lit.html">faut-il jeter son matelas ?</a>). À Saint-Orens, les déchets relèvent de Toulouse Métropole :</p>
+<ul>
+<li><strong>Déchèterie</strong> : la liste des déchèteries grand public publiée par Toulouse Métropole n'en compte pas sur la commune. La déchèterie de Labège, impasse de la Bourgade, dans la commune voisine, figure dans cette liste. Le Pass déchèterie, gratuit, est obligatoire depuis le 1er mars 2024 (demande sur decoset.fr) et donne accès à l'ensemble des déchèteries de Decoset, qui gère les déchèteries grand public de la métropole. Vérifiez les horaires sur le site de Decoset avant de vous déplacer.</li>
+<li><strong>Collecte des encombrants</strong> : depuis le 1er avril 2025, le service est le même dans toutes les communes de la métropole. Elle se fait uniquement sur rendez-vous, en ligne sur le site de Toulouse Métropole ou au 0800 201 440 (appel gratuit). Précisez lors de la prise de rendez-vous qu'il s'agit d'un matelas emballé. C'est une solution utile si vous n'avez pas de véhicule.</li>
+</ul>
+<h2>Les contacts utiles à Saint-Orens et autour</h2>
+<ul>
+<li><strong>Mairie de Saint-Orens-de-Gameville</strong> : 46 avenue de Gameville, 05 61 39 00 00, site ville-saint-orens.fr.</li>
+<li><strong>Toulouse Métropole, déchets</strong> : 0800 201 440 pour les encombrants et les questions de collecte.</li>
+<li><strong>ADIL de la Haute-Garonne</strong> : 4 rue Furgole, 31000 Toulouse, 05 61 22 46 22. Information juridique gratuite pour les locataires et les propriétaires, par exemple en cas de désaccord sur la prise en charge du traitement.</li>
+<li><strong>Information nationale</strong> : 0806 706 806 (prix d'un appel local) et <a href="https://stop-punaises.gouv.fr/" rel="noopener">stop-punaises.gouv.fr</a>.</li>
+<li><strong>Votre médecin ou votre pharmacien</strong> si les piqûres provoquent une forte réaction ou une gêne importante.</li>
+</ul>
+<h2>Combien coûte un traitement à Saint-Orens ?</h2>
+<p>Aucune source publique ne donne de tarif propre à Saint-Orens-de-Gameville : les fourchettes observées pour l'agglomération toulousaine servent de repère, et certaines entreprises ajoutent des frais de déplacement. Le prix dépend surtout de la surface, du nombre de pièces touchées, du degré d'infestation et de la méthode (chaleur, vapeur, cryogénie, produits biocides, souvent combinés). Une maison avec plusieurs chambres coûte en général plus cher qu'un appartement. Nos fourchettes de prix, sourcées et mises à jour, sont dans le guide <a href="/prix-traitement-punaises-de-lit-toulouse.html">prix d'un traitement contre les punaises de lit à Toulouse</a>.</p>
+<h2>Bien choisir l'entreprise</h2>
+<ul>
+<li>Exigez le <strong>certificat Certibiocide</strong> si l'entreprise utilise des produits biocides.</li>
+<li>Demandez un <strong>diagnostic avant devis</strong> et un devis écrit détaillé : méthode, nombre de passages, délai entre les passages, frais de déplacement, garantie éventuelle.</li>
+<li>Méfiez-vous des démarchages à domicile ou par téléphone, des prix annoncés sans visite et des demandes de paiement intégral avant intervention.</li>
+</ul>
+<p class="note">Sources consultées le 17 décembre 2026 : Insee, recensement 2023 (population, évolution 2017-2023, type de logement, statut d'occupation, âge médian, structure par âge, données reprises par villesavivre.fr) ; base Banatic du ministère de l'Intérieur (rattachement à Toulouse Métropole, population municipale, coordonnées de la mairie) ; Toulouse Métropole, pages « Les déchèteries », « Déchèterie de Labège » et page de la commune de Saint-Orens-de-Gameville (collecte des encombrants) ; stop-punaises.gouv.fr ; loi n° 89-462 du 6 juillet 1989, article 6. Tada House est un service de mise en relation, sans lien avec la mairie de Saint-Orens-de-Gameville ni Toulouse Métropole.</p>''',
+faq=[("Qui contacter à Saint-Orens-de-Gameville en cas de punaises de lit ?","Pour le traitement, une entreprise de désinsectisation certifiée. Si vous êtes locataire, prévenez votre bailleur par écrit ; en immeuble, prévenez aussi le syndic. Pour vos droits, l'ADIL de la Haute-Garonne (05 61 22 46 22) informe gratuitement. La mairie (05 61 39 00 00) peut vous orienter."),
+("Comment jeter un matelas infesté à Saint-Orens ?","Emballez-le dans un film plastique fermé et rendez-le inutilisable. Apportez-le dans une déchèterie de Decoset, par exemple celle de Labège, impasse de la Bourgade, avec votre Pass déchèterie gratuit. Sans véhicule, prenez rendez-vous pour la collecte des encombrants au 0800 201 440 en précisant qu'il s'agit d'un matelas emballé. Ne le laissez jamais sur le trottoir sans rendez-vous."),
+("Un logement neuf peut-il avoir des punaises de lit ?","Oui, si elles y sont apportées : les punaises de lit voyagent dans les bagages, les meubles, les matelas et les cartons. Un bâtiment récent ne les empêche pas de s'installer ni de passer d'un logement à l'autre. Inspectez vos affaires avant d'emménager, surtout les meubles et la literie d'occasion.")],
+date='2026-12-17')
 
 print('ok')
