@@ -26,6 +26,7 @@ GUIDES=[
  ('punaises-de-lit-blagnac.html','Punaises de lit à Blagnac'),
  ('punaises-de-lit-muret.html','Punaises de lit à Muret'),
  ('punaises-de-lit-saint-orens-de-gameville.html','Punaises de lit à Saint-Orens-de-Gameville'),
+ ('punaises-de-lit-plaisance-du-touch.html','Punaises de lit à Plaisance-du-Touch'),
 ]
 MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre']
 def fr_date(d):
@@ -1176,5 +1177,56 @@ faq=[("Qui contacter à Saint-Orens-de-Gameville en cas de punaises de lit ?","P
 ("Comment jeter un matelas infesté à Saint-Orens ?","Emballez-le dans un film plastique fermé et rendez-le inutilisable. Apportez-le dans une déchèterie de Decoset, par exemple celle de Labège, impasse de la Bourgade, avec votre Pass déchèterie gratuit. Sans véhicule, prenez rendez-vous pour la collecte des encombrants au 0800 201 440 en précisant qu'il s'agit d'un matelas emballé. Ne le laissez jamais sur le trottoir sans rendez-vous."),
 ("Un logement neuf peut-il avoir des punaises de lit ?","Oui, si elles y sont apportées : les punaises de lit voyagent dans les bagages, les meubles, les matelas et les cartons. Un bâtiment récent ne les empêche pas de s'installer ni de passer d'un logement à l'autre. Inspectez vos affaires avant d'emménager, surtout les meubles et la literie d'occasion.")],
 date='2026-12-17')
+
+# 24. PLAISANCE-DU-TOUCH (2026-12-24)
+guide('punaises-de-lit-plaisance-du-touch.html',
+"Punaises de lit à Plaisance-du-Touch (31830) : que faire",
+"Punaises de lit à Plaisance-du-Touch : premiers gestes en maison ou en appartement, droits des locataires, déchèterie de la rue du Docteur Charcot, encombrants du Grand Ouest Toulousain, contacts utiles, prix et devis gratuit.",
+"Punaises de lit à Plaisance-du-Touch : que faire et qui contacter",
+"Plaisance-du-Touch",
+'''<p class="intro">Plaisance-du-Touch, à l'ouest de Toulouse, compte 21 079 habitants selon l'Insee (population municipale 2023), contre 18 715 en 2017, soit environ 12,6 % d'habitants en plus en six ans. La commune ne fait pas partie de Toulouse Métropole : elle appartient au Grand Ouest Toulousain, qui gère la collecte des déchets de ses neuf communes. Les contacts pour les encombrants ne sont donc pas ceux de Toulouse. Voici les bons réflexes et les contacts locaux si vous trouvez des punaises de lit chez vous.</p>
+<h2>Une commune de maisons, surtout habitées par leurs propriétaires</h2>
+<p>D'après les données Insee 2023, les maisons représentent environ 72 % des logements de Plaisance-du-Touch et les appartements 28 %. Environ 64,4 % des habitants sont propriétaires de leur logement et 35,6 % locataires. L'âge médian est de 40 ans ; 11 % des habitants ont de 65 à 79 ans et 4,6 % ont 80 ans ou plus. Selon votre situation :</p>
+<ul>
+<li><strong>En maison</strong>, c'est vous qui organisez et payez le traitement si vous êtes propriétaire. Vérifiez toutes les chambres, le canapé et la pièce où dorment les invités, et faites traiter la maison en une seule fois pour éviter que les punaises changent de pièce. Une maison avec plusieurs chambres demande plus de préparation : prévoyez du temps pour laver et ensacher le linge avant le passage du professionnel.</li>
+<li><strong>En appartement</strong>, les punaises peuvent passer d'un logement à l'autre par les gaines, les plinthes et les parties communes. Prévenez votre bailleur ou votre syndic sans attendre (voir <a href="/punaises-de-lit-copropriete-syndic.html">copropriété : le rôle du syndic</a>).</li>
+<li><strong>En location</strong>, le bailleur doit fournir un logement exempt de toute infestation d'espèces nuisibles et parasites (article 6 de la loi du 6 juillet 1989). Prévenez-le par écrit dès les premiers signes. Le détail figure dans notre guide <a href="/punaises-de-lit-locataire-proprietaire.html">locataire ou propriétaire : qui paie ?</a></li>
+<li><strong>Si vous louez une chambre ou hébergez souvent de la famille</strong>, inspectez la literie de la chambre d'amis après chaque séjour : les punaises de lit voyagent dans les bagages (voir <a href="/punaises-de-lit-voyage-hotel.html">voyage et hôtel</a>).</li>
+</ul>
+<h2>Les premiers gestes, dès les premiers signes</h2>
+<ol>
+<li><strong>Confirmez</strong> : cherchez des insectes bruns de la taille d'un pépin de pomme, des petites taches noires sur les coutures du matelas et du sommier, des mues. Notre guide <a href="/reconnaitre-punaises-de-lit.html">reconnaître les punaises de lit</a> vous aide à faire le tri. Des piqûres seules ne suffisent pas à conclure (voir <a href="/piqures-punaises-de-lit.html">piqûres de punaises de lit</a>).</li>
+<li><strong>Ne déplacez rien</strong> d'une pièce à l'autre et n'allez pas dormir ailleurs sans précaution : vous risquez d'étendre l'infestation.</li>
+<li><strong>Lavez le linge à 60 °C</strong> ou passez-le au sèche-linge chaud au moins 30 minutes, puis rangez-le dans des sacs fermés, comme le recommande le site officiel stop-punaises.gouv.fr.</li>
+<li><strong>N'utilisez pas d'insecticide en spray ou en diffuseur</strong> : ils dispersent les punaises sans les éliminer et peuvent être dangereux pour la santé (voir <a href="/terre-de-diatomee-insecticides-remedes-punaises-de-lit.html">ce qui marche et ce qui ne marche pas</a>).</li>
+<li><strong>Faites établir un diagnostic</strong> par une entreprise certifiée, puis comparez les devis. Notre guide <a href="/que-faire-punaises-de-lit.html">que faire en attendant le professionnel</a> détaille la préparation.</li>
+</ol>
+<h2>Se débarrasser d'un matelas ou d'un meuble infesté à Plaisance-du-Touch</h2>
+<p>Ne déposez jamais un matelas infesté sur le trottoir sans rendez-vous ni dans un local poubelles : il peut être récupéré et contaminer un autre foyer. Emballez-le dans un film plastique fermé et rendez-le inutilisable (voir <a href="/faut-il-jeter-matelas-punaises-de-lit.html">faut-il jeter son matelas ?</a>). À Plaisance-du-Touch, la collecte relève du Grand Ouest Toulousain, mais la déchèterie de la commune fait partie du réseau de Decoset :</p>
+<ul>
+<li><strong>Déchèterie de Plaisance-du-Touch</strong> : 2 rue du Docteur Charcot. Elle est réservée aux particuliers, avec un véhicule de tourisme (remorque possible) et un volume total de 3 m³ par jour et par usager. Les éléments d'ameublement y sont acceptés ; pour un matelas, demandez sur place dans quelle benne le déposer. Le Pass déchèterie, gratuit, est obligatoire depuis le 1er mars 2024 (demande sur decoset.fr). Vérifiez les horaires sur le site de Decoset avant de vous déplacer.</li>
+<li><strong>Collecte des encombrants</strong> : le Grand Ouest Toulousain propose un enlèvement des encombrants sur rendez-vous au 05 34 55 46 10. Son guide du tri cite les matelas parmi les encombrants. Précisez lors de l'appel qu'il s'agit d'un matelas emballé. C'est une solution utile si vous n'avez pas de véhicule. Le numéro 0800 201 440 de Toulouse Métropole ne concerne pas Plaisance-du-Touch.</li>
+</ul>
+<h2>Les contacts utiles à Plaisance-du-Touch et autour</h2>
+<ul>
+<li><strong>Mairie de Plaisance-du-Touch</strong> : rue Maubec, 05 62 13 52 52, site plaisancedutouch.fr.</li>
+<li><strong>Le Grand Ouest Toulousain, service déchets</strong> : 10 rue François-Arago, 31830 Plaisance-du-Touch, 05 34 55 46 10 (encombrants, bacs, jours de collecte).</li>
+<li><strong>ADIL de la Haute-Garonne</strong> : 4 rue Furgole, 31000 Toulouse, 05 61 22 46 22. Information juridique gratuite pour les locataires et les propriétaires, par exemple en cas de désaccord sur la prise en charge du traitement.</li>
+<li><strong>Information nationale</strong> : 0806 706 806 (prix d'un appel local) et <a href="https://stop-punaises.gouv.fr/" rel="noopener">stop-punaises.gouv.fr</a>.</li>
+<li><strong>Votre médecin ou votre pharmacien</strong> si les piqûres provoquent une forte réaction ou une gêne importante.</li>
+</ul>
+<h2>Combien coûte un traitement à Plaisance-du-Touch ?</h2>
+<p>Aucune source publique ne donne de tarif propre à Plaisance-du-Touch : les fourchettes observées pour l'agglomération toulousaine servent de repère, et certaines entreprises basées à Toulouse ajoutent des frais de déplacement. Le prix dépend surtout de la surface, du nombre de pièces touchées, du degré d'infestation et de la méthode (chaleur, vapeur, cryogénie, produits biocides, souvent combinés). Une maison avec plusieurs chambres coûte en général plus cher qu'un appartement. Nos fourchettes de prix, sourcées et mises à jour, sont dans le guide <a href="/prix-traitement-punaises-de-lit-toulouse.html">prix d'un traitement contre les punaises de lit à Toulouse</a>.</p>
+<h2>Bien choisir l'entreprise</h2>
+<ul>
+<li>Exigez le <strong>certificat Certibiocide</strong> si l'entreprise utilise des produits biocides.</li>
+<li>Demandez un <strong>diagnostic avant devis</strong> et un devis écrit détaillé : méthode, nombre de passages, délai entre les passages, frais de déplacement, garantie éventuelle.</li>
+<li>Méfiez-vous des démarchages à domicile ou par téléphone, des prix annoncés sans visite et des demandes de paiement intégral avant intervention.</li>
+</ul>
+<p class="note">Sources consultées le 24 décembre 2026 : Insee, populations de référence 2023 (population municipale 2023 et 2017) ; Insee, recensement 2023 (type de logement, statut d'occupation, âge médian, structure par âge, données reprises par villesavivre.fr) ; base Banatic du ministère de l'Intérieur (coordonnées de la mairie) ; Ville de Plaisance-du-Touch, page « Gestion des déchets » ; Le Grand Ouest Toulousain, présentation de l'agglomération (juillet 2026) et guide du tri ; Toulouse Métropole, pages « Les déchèteries » et « Déchèterie Plaisance-du-Touch » ; stop-punaises.gouv.fr ; loi n° 89-462 du 6 juillet 1989, article 6. Tada House est un service de mise en relation, sans lien avec la mairie de Plaisance-du-Touch, Le Grand Ouest Toulousain ni Decoset.</p>''',
+faq=[("Qui contacter à Plaisance-du-Touch en cas de punaises de lit ?","Pour le traitement, une entreprise de désinsectisation certifiée. Si vous êtes locataire, prévenez votre bailleur par écrit ; en immeuble, prévenez aussi le syndic. Pour vos droits, l'ADIL de la Haute-Garonne (05 61 22 46 22) informe gratuitement. La mairie (05 62 13 52 52) peut vous orienter."),
+("Comment jeter un matelas infesté à Plaisance-du-Touch ?","Emballez-le dans un film plastique fermé et rendez-le inutilisable. Apportez-le à la déchèterie de Plaisance-du-Touch, 2 rue du Docteur Charcot, avec votre Pass déchèterie gratuit. Sans véhicule, prenez rendez-vous pour l'enlèvement des encombrants auprès du Grand Ouest Toulousain au 05 34 55 46 10 en précisant qu'il s'agit d'un matelas emballé. Ne le laissez jamais sur le trottoir sans rendez-vous."),
+("Plaisance-du-Touch fait-elle partie de Toulouse Métropole ?","Non. Plaisance-du-Touch appartient au Grand Ouest Toulousain, qui organise la collecte des déchets et des encombrants de ses communes. Le numéro des encombrants de Toulouse Métropole (0800 201 440) ne s'applique donc pas ; appelez le 05 34 55 46 10.")],
+date='2026-12-24')
 
 print('ok')
