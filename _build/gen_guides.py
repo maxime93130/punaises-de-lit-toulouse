@@ -28,6 +28,7 @@ GUIDES=[
  ('punaises-de-lit-saint-orens-de-gameville.html','Punaises de lit à Saint-Orens-de-Gameville'),
  ('punaises-de-lit-plaisance-du-touch.html','Punaises de lit à Plaisance-du-Touch'),
  ('punaises-de-lit-portet-sur-garonne.html','Punaises de lit à Portet-sur-Garonne'),
+ ('punaises-de-lit-aucamville.html','Punaises de lit à Aucamville'),
 ]
 MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre']
 def fr_date(d):
@@ -1282,5 +1283,58 @@ faq=[("Qui contacter à Portet-sur-Garonne en cas de punaises de lit ?","Pour le
 ("Comment jeter un matelas infesté à Portet-sur-Garonne ?","Emballez-le dans un film plastique fermé et rendez-le inutilisable. Apportez-le à la déchèterie de Roques (carte d'accès à retirer à l'accueil) ou à celle de Muret (après enregistrement de votre plaque d'immatriculation). Sans véhicule, prenez rendez-vous pour la collecte des encombrants de la commune depuis le site de la mairie, en précisant qu'il s'agit d'un matelas emballé. Ne le laissez jamais sur le trottoir en dehors d'une collecte prévue."),
 ("Le Pass déchèterie de Toulouse Métropole fonctionne-t-il à Portet-sur-Garonne ?","Non. Portet-sur-Garonne fait partie du Muretain Agglo, qui gère ses propres déchèteries. Les habitants y accèdent avec une carte d'accès (Roques) ou après enregistrement de leur plaque d'immatriculation (Muret, Labarthe-sur-Lèze).")],
 date='2026-12-28')
+
+# 26. AUCAMVILLE (2026-12-31)
+guide('punaises-de-lit-aucamville.html',
+"Punaises de lit à Aucamville (31140) : que faire",
+"Punaises de lit à Aucamville : premiers gestes en appartement ou en maison, déménagement et meubles d'occasion, droits des locataires, déchèterie de Saint-Alban, encombrants de Toulouse Métropole, contacts utiles, prix et devis gratuit.",
+"Punaises de lit à Aucamville : que faire et qui contacter",
+"Aucamville",
+"""<p class="intro">Aucamville, commune de Toulouse Métropole au nord de Toulouse, compte 9 623 habitants selon l'Insee (population municipale 2023), contre 8 408 en 2017, soit environ 14,5 % d'habitants en plus en six ans. Sur à peine 400 hectares, c'est une commune dense et jeune, où près d'un habitant sur deux est locataire. Les punaises de lit y arrivent comme ailleurs : dans les bagages, les meubles et matelas d'occasion, lors d'un déménagement. Voici les bons réflexes et les contacts locaux si vous en trouvez chez vous.</p>
+<h2>Une commune jeune, partagée entre locataires et propriétaires</h2>
+<p>D'après les données Insee 2023, les appartements représentent environ 51,6 % des logements d'Aucamville et les maisons 48,4 %. Environ 52,2 % des habitants sont propriétaires de leur logement et 47,8 % locataires. L'âge médian est de 36 ans, et près d'un habitant sur quatre a entre 25 et 39 ans (24,7 %). Selon votre situation :</p>
+<ul>
+<li><strong>En appartement</strong>, les punaises peuvent passer d'un logement à l'autre par les gaines, les plinthes et les parties communes. Prévenez votre bailleur ou votre syndic sans attendre (voir <a href="/punaises-de-lit-copropriete-syndic.html">copropriété : le rôle du syndic</a>).</li>
+<li><strong>En location</strong>, le bailleur doit fournir un logement exempt de toute infestation d'espèces nuisibles et parasites (article 6 de la loi du 6 juillet 1989). Prévenez-le par écrit dès les premiers signes. Le détail figure dans notre guide <a href="/punaises-de-lit-locataire-proprietaire.html">locataire ou propriétaire : qui paie ?</a></li>
+<li><strong>En maison</strong>, c'est vous qui organisez et payez le traitement si vous êtes propriétaire. Vérifiez toutes les chambres, le canapé et la pièce où dorment les invités, et faites traiter la maison en une seule fois pour éviter que les punaises changent de pièce.</li>
+<li><strong>En colocation ou en logement étudiant</strong>, prévenez tous les occupants : un traitement ne fonctionne que si tout le logement est préparé en même temps (voir <a href="/punaises-de-lit-etudiants-toulouse.html">étudiants : résidence, Crous, colocation</a>).</li>
+</ul>
+<h2>Déménagement et meubles d'occasion : les moments à risque</h2>
+<p>Dans une commune qui gagne des habitants et où près de la moitié des foyers sont locataires, les arrivées et les départs sont fréquents. Les punaises de lit ne viennent pas du logement mais de ce que l'on y apporte. Avant d'acheter ou de récupérer un matelas, un sommier, un canapé ou une tête de lit d'occasion, inspectez les coutures, les angles et les fentes à la lampe. Méfiez-vous des meubles laissés sur le trottoir. Lors d'un emménagement, défaites les cartons pièce par pièce en regardant les recoins, et lavez à 60 °C le linge qui a voyagé. Si vous aviez des punaises dans votre ancien logement, faites-le traiter avant de partir.</p>
+<h2>Les premiers gestes, dès les premiers signes</h2>
+<ol>
+<li><strong>Confirmez</strong> : cherchez des insectes bruns de la taille d'un pépin de pomme, des petites taches noires sur les coutures du matelas et du sommier, des mues. Notre guide <a href="/reconnaitre-punaises-de-lit.html">reconnaître les punaises de lit</a> vous aide à faire le tri. Des piqûres seules ne suffisent pas à conclure (voir <a href="/piqures-punaises-de-lit.html">piqûres de punaises de lit</a>).</li>
+<li><strong>Ne déplacez rien</strong> d'une pièce à l'autre et n'allez pas dormir ailleurs sans précaution : vous risquez d'étendre l'infestation.</li>
+<li><strong>Lavez le linge à 60 °C</strong> ou passez-le au sèche-linge chaud au moins 30 minutes, puis rangez-le dans des sacs fermés, comme le recommande le site officiel stop-punaises.gouv.fr.</li>
+<li><strong>N'utilisez pas d'insecticide en spray ou en diffuseur</strong> : ils dispersent les punaises sans les éliminer et peuvent être dangereux pour la santé (voir <a href="/terre-de-diatomee-insecticides-remedes-punaises-de-lit.html">ce qui marche et ce qui ne marche pas</a>).</li>
+<li><strong>Faites établir un diagnostic</strong> par une entreprise certifiée, puis comparez les devis. Notre guide <a href="/que-faire-punaises-de-lit.html">que faire en attendant le professionnel</a> détaille la préparation.</li>
+</ol>
+<h2>Se débarrasser d'un matelas ou d'un meuble infesté à Aucamville</h2>
+<p>Ne déposez jamais un matelas infesté sur le trottoir sans rendez-vous ni dans un local poubelles : il peut être récupéré et contaminer un autre foyer. Emballez-le dans un film plastique fermé et rendez-le inutilisable (voir <a href="/faut-il-jeter-matelas-punaises-de-lit.html">faut-il jeter son matelas ?</a>). À Aucamville, les déchets relèvent de Toulouse Métropole :</p>
+<ul>
+<li><strong>Déchèterie de Saint-Alban</strong> : 2 impasse Jean Rouquette, 31140 Saint-Alban, dans la commune voisine. La liste des déchèteries grand public de Toulouse Métropole n'en compte pas sur la commune d'Aucamville, et la mairie renvoie vers celle de Saint-Alban. Elle est réservée aux particuliers, avec un véhicule de tourisme (remorque possible) et un volume total de 3 m³ par jour et par usager. Les éléments d'ameublement y sont acceptés ; pour un matelas, demandez sur place dans quelle benne le déposer. Le Pass déchèterie, gratuit, est obligatoire depuis le 1er mars 2024 (demande sur decoset.fr) et donne accès à l'ensemble des déchèteries de Decoset. Vérifiez les horaires sur le site de Decoset avant de vous déplacer.</li>
+<li><strong>Collecte des encombrants</strong> : depuis le 1er avril 2025, le service est le même dans toutes les communes de la métropole. Elle se fait uniquement sur rendez-vous, en ligne sur le site de Toulouse Métropole ou auprès de Toulouse Métropole Interventions au 0800 201 440 (appel gratuit, du lundi au vendredi de 8 h 30 à 12 h 30 et de 13 h 30 à 17 h). Les objets se sortent à l'adresse indiquée la veille de la collecte, à partir de 20 h, et ne doivent pas dépasser 50 kg. Précisez lors de la prise de rendez-vous qu'il s'agit d'un matelas emballé. Un dépôt sur la voie publique sans rendez-vous est un dépôt sauvage, passible d'une amende pouvant aller jusqu'à 1 500 €.</li>
+</ul>
+<h2>Les contacts utiles à Aucamville et autour</h2>
+<ul>
+<li><strong>Mairie d'Aucamville</strong> : place Jean Bazerque, 05 62 75 94 94, site ville-aucamville.fr.</li>
+<li><strong>Toulouse Métropole Interventions</strong> : 0800 201 440 pour les encombrants et les questions de collecte.</li>
+<li><strong>ADIL de la Haute-Garonne</strong> : 4 rue Furgole, 31000 Toulouse, 05 61 22 46 22. Information juridique gratuite pour les locataires et les propriétaires, par exemple en cas de désaccord sur la prise en charge du traitement.</li>
+<li><strong>Information nationale</strong> : 0806 706 806 (prix d'un appel local) et <a href="https://stop-punaises.gouv.fr/" rel="noopener">stop-punaises.gouv.fr</a>.</li>
+<li><strong>Votre médecin ou votre pharmacien</strong> si les piqûres provoquent une forte réaction ou une gêne importante.</li>
+</ul>
+<h2>Combien coûte un traitement à Aucamville ?</h2>
+<p>Aucune source publique ne donne de tarif propre à Aucamville : les fourchettes observées pour l'agglomération toulousaine servent de repère, et certaines entreprises ajoutent des frais de déplacement. Le prix dépend surtout de la surface, du nombre de pièces touchées, du degré d'infestation et de la méthode (chaleur, vapeur, cryogénie, produits biocides, souvent combinés). Un appartement d'une ou deux pièces coûte en général moins cher qu'une maison avec plusieurs chambres. Nos fourchettes de prix, sourcées et mises à jour, sont dans le guide <a href="/prix-traitement-punaises-de-lit-toulouse.html">prix d'un traitement contre les punaises de lit à Toulouse</a>.</p>
+<h2>Bien choisir l'entreprise</h2>
+<ul>
+<li>Exigez le <strong>certificat Certibiocide</strong> si l'entreprise utilise des produits biocides.</li>
+<li>Demandez un <strong>diagnostic avant devis</strong> et un devis écrit détaillé : méthode, nombre de passages, délai entre les passages, frais de déplacement, garantie éventuelle.</li>
+<li>Méfiez-vous des démarchages à domicile ou par téléphone, des prix annoncés sans visite et des demandes de paiement intégral avant intervention.</li>
+</ul>
+<p class="note">Sources consultées le 31 décembre 2026 : Insee, populations de référence 2023 (population municipale 2023 et 2017) ; Insee, recensement 2023 (type de logement, statut d'occupation, âge médian, structure par âge, données reprises par villesavivre.fr) ; base Banatic du ministère de l'Intérieur (rattachement à Toulouse Métropole, coordonnées de la mairie) ; Toulouse Métropole, pages « Commune d'Aucamville » (superficie, encombrants), « Les déchèteries », « Déchèterie de Saint-Alban », « Contacter Toulouse Métropole Interventions » et affiche « Que faire de mon objet encombrant ? » ; Ville d'Aucamville, pages « Collecte des déchets » et « Collecte des encombrants » ; stop-punaises.gouv.fr ; loi n° 89-462 du 6 juillet 1989, article 6. Tada House est un service de mise en relation, sans lien avec la mairie d'Aucamville ni Toulouse Métropole.</p>""",
+faq=[("Qui contacter à Aucamville en cas de punaises de lit ?","Pour le traitement, une entreprise de désinsectisation certifiée. Si vous êtes locataire, prévenez votre bailleur par écrit ; en immeuble, prévenez aussi le syndic. Pour vos droits, l'ADIL de la Haute-Garonne (05 61 22 46 22) informe gratuitement. La mairie (05 62 75 94 94) peut vous orienter."),
+("Comment jeter un matelas infesté à Aucamville ?","Emballez-le dans un film plastique fermé et rendez-le inutilisable. Apportez-le à la déchèterie de Saint-Alban, 2 impasse Jean Rouquette, avec votre Pass déchèterie gratuit. Sans véhicule, prenez rendez-vous pour la collecte des encombrants sur le site de Toulouse Métropole ou au 0800 201 440, en précisant qu'il s'agit d'un matelas emballé. Ne le laissez jamais sur le trottoir sans rendez-vous."),
+("Y a-t-il une déchèterie à Aucamville ?","Non, la liste des déchèteries grand public de Toulouse Métropole n'en compte pas sur la commune. La plus proche est celle de Saint-Alban, impasse Jean Rouquette, accessible avec le Pass déchèterie de Decoset, valable dans toutes les déchèteries de la métropole.")],
+date='2026-12-31')
 
 print('ok')
